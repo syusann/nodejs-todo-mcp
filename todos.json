@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "task": "學習 MCP 協議",
+    "done": false
+  },
+  {
+    "id": 2,
+    "task": "完成待辦事項功能",
+    "done": false
+  },
+  {
+    "id": 3,
+    "task": "測試 MCP 服務器",
+    "done": true
+  },
+  {
+    "id": 4,
+    "task": "study start ezo without wrapper",
+    "done": false
+  }
+]
